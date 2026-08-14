@@ -1,0 +1,37 @@
+[
+  //First All Cities
+
+  {
+    "name": "Capital Palace",
+    "isNationalWonder": true,
+    "production": 1,
+    "science": 0,
+    "gold": 1,
+    "culture": 2,
+    "cost": 1,
+    "uniques": [
+      "Indicates the capital city"
+    ]
+  },
+
+  //Unique Nation or Race Buildings
+  {
+    "name": "Fungi Tower",
+		"isWonder": true,
+		"uniqueTo": "Mycorrhiza",
+    "food": 2,
+		"happiness": 2,
+    "science": 1,
+		"cost": 0,
+		"uniques": [
+			"Can only be built <in [Capital] cities>",
+			"Automatically built in all cities where it is buildable"
+		],
+		"quote": "I look around and see that others have begun to build bases. Operation centers made of steel. But not us. Because the true home is not some building made of lead, but rather the people around you. Surround yourself with them. And you'l be home forever.",
+		"civilopediaText": [
+			{
+				"text": "The New Star Operations Center consists of large and mobile encampments. Since they are set up according to their missions. They do not have a fixed location and are constantly moving."
+			}
+		]
+  }
+]

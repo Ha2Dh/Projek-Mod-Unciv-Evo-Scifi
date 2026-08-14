@@ -1,0 +1,121 @@
+[
+	//*Default Tech - Universal Tech Tree*//
+	{
+		"columnNumber": 0 ,
+		"era": "Rebirth" ,
+		"techCost": 25 , 
+		"buildingCost": 60 ,
+		"techs": [
+			{
+				"name": "Start Evolution" ,
+				"row": 3 ,
+				"quote": "Start" ,
+                "cost": 25 ,
+                "uniques": ["Starting tech"]
+			}
+		]	
+	} ,
+    {
+		"columnNumber": 1 ,
+		"era": "Rebirth" ,
+		"techCost": 50 ,
+		"buildingCost": 100 ,
+		"wonderCost": 100 ,
+		"techs": [
+			{
+				"name": "Spiritual I",
+				"row": 1,
+				"cost": 50,
+				"prerequisites": ["Rebirth"],
+				"quote": "Faith"
+			},
+            {
+				"name": "Quality of Life I" ,
+				"row": 2 ,
+				"quote": "Easy" ,
+                "cost": 50 ,
+                "prerequisites": ["Rebirth"]
+			},
+			{
+				"name": "Productivity I",
+				"row": 3,
+				"cost": 60,
+				"prerequisites": ["Rebirth"],
+				"quote": "Active"
+			},
+			{
+				"name": "Knowledge I",
+				"row": 4,
+				"cost": 70,
+				"prerequisites":["Rebirth"],
+				"quote": "Mind, Science, etc."
+			}
+		]
+	} ,
+    {
+		"columnNumber": 3 ,
+		"era": "Learning" ,
+		"techCost": 100 ,
+		"buildingCost": 150 ,
+		"wonderCost": 150 ,
+		"techs": [
+            {
+				"name": "Quality of Life II" ,
+				"row": 2 ,
+				"quote": "." ,
+                "cost": 100 ,
+                "prerequisites": ["Quality of Life I"],
+				"uniques":["Enables embarkation for land units"]
+			}
+		]
+	},
+	
+		//Race or Nation Exclusiv Unique Tech Tree//
+		
+		//C1
+		
+		//C2
+		
+		//C3
+		
+		//C4
+
+	//C5. Mushroom
+	{
+		"columnNumber": 0 ,
+		"era": "Rebirth" ,
+		"techCost": 25 , 
+		"buildingCost": 60 ,
+		"techs": [
+			{
+				"name": "Spore Biology" ,
+				"row": 10 ,
+				"quote": "Mushroom" ,
+                "cost": 0 ,
+                "uniques": ["Fungi tech",
+			                "Only available <for [Mycorrhiza] Civilizations>"
+						]
+			}
+		]	
+	},
+
+	{
+		"columnNumber": 1 ,
+		"era": "Rebirth" ,
+		"techCost": 20 , 
+		"buildingCost": 40 ,
+		"techs": [
+			{
+				"name": "Fungal Insting" ,
+				"row": 10 ,
+				"quote": "Mushroom" ,
+                "cost": 0 ,
+				"prerequisites": ["Spore Biology"],
+                "uniques": ["Fungal",
+			                "Only available <for [Mycorrhiza] Civilizations>"
+						]
+			}
+		]	
+	},
+
+]

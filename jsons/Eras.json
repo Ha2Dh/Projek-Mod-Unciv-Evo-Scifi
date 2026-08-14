@@ -1,0 +1,184 @@
+[
+  {
+    "name": "Rebirth",
+    "researchAgreementCost": 100,
+    "startingSettlerCount": 1,
+    "startingSettlerUnit": "Imigrant",
+    "startingWorkerCount": 0,
+    "startingWorkerUnit": "",
+    "startingMilitaryUnitCount": 1,
+    "startingMilitaryUnit": "Soldier",
+    "startingGold": 00,
+    "startingCulture": 0,
+    "settlerPopulation": 1,
+    "settlerBuildings": [],
+    "baseUnitBuyCost": 120,
+    "embarkDefense": 0,
+    "startPercent": 0,
+    "friendBonus": {
+      "Cultured": [
+        "Provides [+1 Culture] per turn"
+      ],
+      "Maritime": [
+        "Provides [+2 Food] [in capital] per turn"
+      ],
+      "Mercantile": [
+        "Provides [+1] Happiness"
+      ],
+      "Religious": [
+        "Provides [+1 Faith] per turn"
+      ],
+      "Militaristic": [
+        "Provides military units every ≈[20] turns"
+      ]
+    },
+    "allyBonus": {
+      "Cultured": [
+        "Provides [+5 Culture] per turn"
+      ],
+      "Maritime": [
+        "Provides [+2 Food] [in capital] per turn",
+        "Provides [+1 Food] [in all cities] per turn"
+      ],
+      "Mercantile": [
+        "Provides [+2] Happiness",
+        "Provides a unique luxury"
+      ],
+      "Religious": [
+        "Provides [+3 Faith] per turn"
+      ],
+      "Militaristic": [
+        "Provides military units every ≈[15] turns"
+      ]
+    },
+    "iconRGB": [
+      76,
+      176,
+      81
+    ]
+  },
+  {
+    "name": "Learning",
+    "researchAgreementCost": 250,
+    "startingSettlerCount": 1,
+    "startingSettlerUnit": "Imigrant",
+    "startingWorkerCount": 1,
+    "startingWorkerUnit": "Worker",
+    "startingMilitaryUnitCount": 1,
+    "startingMilitaryUnit": "Soldier",
+    "startingGold": 100,
+    "startingCulture": 100,
+    "settlerPopulation": 1,
+    "baseUnitBuyCost": 200,
+    "embarkDefense": 2,
+    "startPercent": 10,
+    "friendBonus": {
+      "Cultured": [
+        "Provides [+3 Culture] per turn"
+      ],
+      "Maritime": [
+        "Provides [+2 Food] [in capital] per turn"
+      ],
+      "Mercantile": [
+        "Provides [+2] Happiness"
+      ],
+      "Religious": [
+        "Provides [+3 Faith] per turn"
+      ],
+      "Militaristic": [
+        "Provides military units every ≈[20] turns"
+      ]
+    },
+    "allyBonus": {
+      "Cultured": [
+        "Provides [+10 Culture] per turn"
+      ],
+      "Maritime": [
+        "Provides [+2 Food] [in capital] per turn",
+        "Provides [+1 Food] [in all cities] per turn"
+      ],
+      "Mercantile": [
+        "Provides [+3] Happiness",
+        "Provides a unique luxury"
+      ],
+      "Religious": [
+        "Provides [+6 Faith] per turn"
+      ],
+      "Militaristic": [
+        "Provides military units every ≈[17] turns"
+      ]
+    },
+    "iconRGB": [
+      233,
+      31,
+      99
+    ]
+  },
+
+  {
+    "name": "Level III",
+    "researchAgreementCost": 575,
+    "startingSettlerCount": 1,
+    "startingSettlerUnit": "Imigrant",
+    "startingWorkerCount": 1,
+    "startingWorkerUnit": "Worker",
+    "startingMilitaryUnitCount": 1,
+    "startingMilitaryUnit": "Soldier",
+    "startingGold": 400,
+    "startingCulture": 400,
+    "settlerPopulation": 1,
+    "baseUnitBuyCost": 200,
+    "embarkDefense": 5,
+    "startPercent": 10,
+    /*
+		"startingObsoleteWonders": [
+
+		],
+    "citySound": "cityClassical",
+    "uniques": [
+			"Every major Civilization gains a spy once a civilization enters this era"
+		],
+		*/
+    "friendBonus": {
+      "Cultured": [
+        "Provides [+3 Culture] per turn"
+      ],
+      "Maritime": [
+        "Provides [+2 Food] [in capital] per turn"
+      ],
+      "Mercantile": [
+        "Provides [+2] Happiness"
+      ],
+      "Religious": [
+        "Provides [+3 Faith] per turn"
+      ],
+      "Militaristic": [
+        "Provides military units every ≈[20] turns"
+      ]
+    },
+    "allyBonus": {
+      "Cultured": [
+        "Provides [+10 Culture] per turn"
+      ],
+      "Maritime": [
+        "Provides [+2 Food] [in capital] per turn",
+        "Provides [+1 Food] [in all cities] per turn"
+      ],
+      "Mercantile": [
+        "Provides [+3] Happiness",
+        "Provides a unique luxury"
+      ],
+      "Religious": [
+        "Provides [+6 Faith] per turn"
+      ],
+      "Militaristic": [
+        "Provides military units every ≈[17] turns"
+      ]
+    },
+    "iconRGB": [
+      233,
+      31,
+      99
+    ]
+  }
+]

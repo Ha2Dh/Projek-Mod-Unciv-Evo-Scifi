@@ -1,0 +1,26 @@
+{
+	"isBaseRuleset": true,
+	
+	"name": "Mod Imajinatif",
+	"author": "Aku & AI",
+	"version": "0.1",
+	"summary": "Perang antar Makhluk dan Spesies",
+	"description": "Sebuah mod total conversion dimana Spesies Biologis seperti Jamur, Burung, Pohon, dan lainnya telah berevolusi menjadi Makhluk Cerdas yang membangun Peradaban seperti Manusia.     Dan adanya multi Dimensi yang ditempati Makhluk Misterius yang tidak diketahui Spesies Biologis.",
+	
+	"constants":{
+		"maxXPfromBarbarians":999999999,
+		"cityStrengthBase": 10,
+		"cityStrengthPerPop": 0.1,
+		"cityStrengthFromTechsMultiplier": 3.0,
+		"cityStrengthFromTechsExponent": 1.5,
+		"unitSupplyPerPopulation": 10,
+		"pantheonBase": 20,
+        "maxLakeSize": 9,
+		"tributeGlobalModifier": 50,
+		"tributeLocalModifier": 150
+		},
+		
+	"uniques": [
+		"Can trade civilization introductions for [100] Gold",
+		]
+}

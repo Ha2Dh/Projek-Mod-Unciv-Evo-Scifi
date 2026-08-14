@@ -1,0 +1,19 @@
+[
+
+	{
+		"name": "Heal Instantly",
+		"uniques": ["[This Unit] heals [80] HP", "Doing so will consume this opportunity to choose a Promotion"],
+		"unitTypes": ["Melee","Ranged"],
+        "row": 0,
+        "column": 0
+    },
+
+	// Ranged+Siege
+	{
+		"name": "Accuracy",
+		"uniques": ["[+25]% Strength <when fighting in [Open terrain] tiles> <when attacking>"],
+		"unitTypes": ["Infantry","Ranged"],
+        "column": 1,
+        "row": 1
+    }
+    ]

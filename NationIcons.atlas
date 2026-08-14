@@ -1,0 +1,27 @@
+
+NationIcons.png
+size: 1024, 1024
+format: RGBA8888
+filter: MipMapLinearLinear, MipMapLinearLinear
+repeat: none
+NationIcons/Barbarians
+  rotate: false
+  xy: 2, 202
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Nusantara
+  rotate: false
+  xy: 102, 2
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Uni Asia
+  rotate: false
+  xy: 104, 102
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1

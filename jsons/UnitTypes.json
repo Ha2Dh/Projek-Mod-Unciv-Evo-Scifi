@@ -1,0 +1,112 @@
+[
+	// A. Netral-Universal Unit Type //
+	
+	// A1. Civilian
+
+	{
+		"name": "Civilian",
+		"movementType":"Land"
+	},
+	{
+		"name": "Civilian-Water",
+		"movementType":"Water"
+	},
+	
+	// A2. Combat Unit
+	{
+		"name": "Ranged",
+		"movementType": "Land"
+	},
+	{
+		"name": "Melee",
+		"movementType": "Land"
+	},
+	
+  	{
+		"name": "Drone",
+		"movementType": "Land",
+		"uniques": [
+			"Can pass through impassable tiles",
+			"All tiles cost 1 movement",
+			"No defensive terrain bonus",
+			"Ignores Zone of Control",
+			"[+100]% Strength <when defending> <when [Embarked]>",
+			"[+1] Sight <when[Embarked]>",
+			"Eliminates combat penalty for attacking across a coast",
+			"Eliminates combat penalty for attacking over a river",
+			"May travel on Water tiles without embarking",
+			"May attack when embarked",
+			"[1] Movement point cost to disembark",
+			"[1] Movement point cost to embark"
+		]
+	},
+	
+	
+	// B. Barbarian - Criminal Unit Type//
+	{
+		"name": "Barbarian-Unit",
+		"movementType":"Land",
+		"uniques": [
+		          "[1] Sight",
+				  "May heal outside of friendly territory"
+		           ]
+	},
+	
+	
+	// C. Race or Nation Unit Type //
+	
+	// C1. Human
+	// C1. Melee
+	{
+		"name": "Human Melee",
+		"uniques": ["Human"],
+		"movementType":"Land"
+	},
+	// C1. Civilian
+	{
+		"name": "Civilian Human",
+		"uniques": ["Human"],
+		"movementType": "Land"
+	},
+	
+	// C2. Ghayb
+	
+	// C3. Astral
+	
+	// C4. Bird
+	// C4. Civilian
+	{
+		"name": "Civilian Bird",
+		"uniques": ["Bird"],
+		"movementType": "Land"
+	},
+	
+	// C5. Mushroom
+	// C5. Melee
+	{
+	    "name": "Mushroom Melee",
+	    "uniques": ["Mushroom", "[+25]% Strength <vs [Tree] units>"],
+	    "movementType": "Land"
+	},
+	// C5. Civilian
+	{
+		"name": "Civilian Mushroom",
+		"uniques": ["Mushroom"],
+		"movementType":"Land"
+	},
+	
+	// C6. Plants
+	// C6. Civilian
+	{
+		"name": "Civilian Tree",
+		"uniques": ["Tree"],
+		"movementType": "Land"
+	},
+	
+	
+	// D. CityStates Unit Type//
+	
+
+
+	
+]

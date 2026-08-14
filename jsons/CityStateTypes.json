@@ -1,0 +1,25 @@
+[
+    {
+        "name": "Hermit Crab-type",
+        "friendBonusUniques": [
+        "[+10 Culture]"
+         ],
+        "allyBonusUniques": [
+        "[+25 Culture]",
+        "[+100]% [Culture] from every [Capital Palace]",
+		"[10]% Strength for cities"
+         ],
+        "color": [139, 96, 255]
+    }
+    
+    {
+        "name": "Cat-Type",
+        "friendBonusUniques": [
+            "[+2 Happiness] [in capital]"
+            ],
+        "allyBonusUniques": [
+            "[+4 Happiness] [in capital]","[+10]℅ [Happiness] from every [Capital Palace]","[+1 Happiness] [in all cities]","[+10]℅ [Happiness] from City-States"
+            ]
+        "color": [0,0, 0]
+    }
+]

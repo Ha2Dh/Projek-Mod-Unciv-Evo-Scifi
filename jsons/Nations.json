@@ -1,0 +1,175 @@
+[
+	// Other //
+	{
+		"name": "Spectator",
+		"outerColor": [255,255,255],
+		"innerColor": [0,0,0]
+	} ,
+
+	// Barbarians or Criminal-Group //
+	{
+		"name": "Barbarians",
+		"outerColor": [0, 0, 0],
+		"innerColor": [198, 243, 102],
+		"uniques": ["Can only heal by pillaging", "All units movement 1"]
+	},
+
+	// Nation or Race //
+	// C1
+	{
+		"name": "Human",
+		"leaderName": "Man",
+		"adjective": ["Adam"],
+		"preferredVictoryType": "Domination",
+		"startBias": ["Grassland"],
+		
+		"startIntroPart1": ".",
+		"startIntroPart2": "'.'",
+		"declaringWar": " .",
+		"attacked": "!",
+		"defeated": "... .",
+		"introduction": ".",
+		"neutralHello": ".",
+		"hateHello": ".",
+		"denounced": "",
+		"declaringFriendship": "",
+		"tradeRequest": ".",
+		
+		"outerColor": [112, 128, 144],
+		"innerColor": [173, 216, 230],
+		"uniqueColor": [128, 210, 0],
+		"uniques": [// Filosofi +10 HP (Mereka veteran survival)
+			"[+10] HP when healing",
+			
+			"[+1] Production from [Forest] tiles",
+			
+			// Bonus: Lebih cepat naik pangkat
+			"[+25]% XP gained from combat",
+			
+			// Kelemahan: Mereka sedikit paranoid/terisolasi
+			"City-State Influence degrades [+25]% faster"],
+		"uniqueUnits": [],
+		"cities": 
+		["City", "Bunker", "Sektor 07", "Last Hope"],
+		"spyNames": [
+			"Spy1",
+			"Spy2",
+			"Spy3"
+		]
+	},
+	
+	//C2
+	{
+		"name": "Ghayb",
+		"leaderName": "Jinn Thnator",
+		"adjective": ["Necro"],
+		"preferredVictoryType": "Domination",
+		"startBias": ["Snow"],
+		"cityNames": ["Bonecrag", "Skullspire", "Gravehoof"],
+		"outerColor": [112, 128, 144],
+		"innerColor": [128, 0, 128],
+		"uniqueColor": [128, 0, 128],
+		"uniques": [
+		    "Cannot grow cities naturally with Food",
+			"Can artificially create people with unique buildings",
+		    "Units revive with [50%] HP once per battle",
+		"Enemy units lose [-10%] Strength near [Bone Monolith]"],
+		"cities": [
+			""
+		]
+	},
+	
+	//C3
+	
+	//C4
+	{
+		"name": "Bird",
+		"leaderName": "Chaliph Cirp",
+		"adjective": ["Avian"],
+		"preferredVictoryType": "Domination",
+		"startBias": ["Jungle", "Hill", "Mountain"],
+		"outerColor": [105, 105, 105],
+		"innerColor": [255, 69, 0],
+		"uniqueColor": [255, 69, 0],
+		"uniques": ["Units move through [Rough Terrain] without penalty", "[+30%] Production for [Military Units]"],
+		"cities": ["Cirpp", "Chirpcicuit", "Sarang"],
+	},
+	
+	//C5
+	{
+		"name": "Mushroom",
+		"leaderName": "Fungara",
+		"adjective": ["Mycoid"],
+		"preferredVictoryType": "Domination",
+		"startBias": ["Marsh"],
+		
+		"outerColor": [75, 0, 130],
+		"innerColor": [50, 195, 45],
+		"uniqueColor": [255, 215, 0],
+		"uniques": ["[+1] Food from [Marsh] tiles",
+		            "Units can convert [Plains] to [Marsh]"],
+		"cities": ["Sporehold", "Mushveil", "Fungalglow"]
+	},
+	
+	//C6
+	{
+		"name": "Tree's Race",
+		"leaderName": "Sylvara",
+		"adjective": ["Sylvan"],
+		"preferredVictoryType": "Domination",
+		"startBias": ["Forest", "Jungle"],
+		
+		"startIntroPart1": ".",
+		"startIntroPart2": "'.'",
+		"declaringWar": " .",
+		"attacked": "!",
+		"defeated": "... .",
+		"introduction": ".",
+		"neutralHello": ".",
+		"hateHello": ".",
+		"denounced": "",
+		"declaringFriendship": "",
+		"tradeRequest": ".",
+		
+		"outerColor": [34, 139, 34],
+		"innerColor": [124, 252, 0],
+		"uniqueColor": [124, 252, 0],
+		"uniques": ["All units heal [+10] HP per turn in [Forest]", "Can instantly grow [Forest] on owned tiles once per city"],
+		"uniqueUnits": [],
+		"cities": 
+		["Everroot", "Barkhaven", "Leafspire"],
+		"spyNames": [
+			"Spy1",
+			"Spy2",
+			"Spy3"
+		]
+	},
+
+	//City States //
+	{
+		"name": "Hermit Crab",
+		"adjective": ["Hermit Crab"],
+		"cityStateType": "Hermit Crab-type",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": "You fiend! History shall remember this!",
+		"outerColor": [0, 0, 0],
+		"innerColor": [185, 23, 178],
+		"cities": ["Shill"]
+	}
+	
+	{
+	    "name": "Cat",
+		"adjective": ["Cat"],
+		"cityStateType": "Cat-type",
+
+		"declaringWar": "Meow meow!",
+		"attacked": "**hissh** eow meomeow!!",
+		"defeated": "...",
+		"outerColor": [0, 0, 0],
+		"innerColor": [1, 22, 1],
+		"cities": ["Purr"]
+	}
+
+]

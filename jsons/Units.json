@@ -1,0 +1,229 @@
+[
+    // Base Units //
+	
+    // Civilian
+    {
+		"name": "Settler" ,
+		"unitType": "Civilian" ,
+		"movement": 3 ,
+		"cost": 40 ,
+		"uniques": [
+			"Founds a new city" ,
+			"Excess Food converted to Production when under construction" ,
+			"Requires at least [2] population"
+		] ,
+		"hurryCostModifier": 20 ,
+        "requiredTech": "Rebirth" ,
+		"civilopediaText": [
+			{
+				"Separator": true
+			} ,
+			{
+				"text": "Build New Settlement"
+			}
+		]
+	} ,
+	{
+		"name": "Worker" ,
+		"unitType": "Civilian" ,
+		"movement": 3 ,
+		"uniques": [
+	        "Only available <for [City-States] Civilizations>",
+			"Can build [Land] improvements on tiles" ,
+			"May create improvements on water resources" ,
+			"Can build [Water] improvements on tiles"
+		] ,
+		"cost": 20 ,
+		"civilopediaText": [
+			{
+				"Separator": true
+			} ,
+			{
+                "text": "Build! Build! Build!"
+            }
+		]
+	} ,
+
+	// Water
+	{
+		"name": "Work Boats",
+		"unitType": "Civilian-Water",
+		"movement": 2,
+		"cost": 15,
+		"uniques": [
+			"May create improvements on water resources",
+			"Double Movement on [Coast]"
+		],
+		"hurryCostModifier": 20
+	},
+	
+	// Combat
+	// Melee
+	{
+		"name": "Combatan" ,
+		"unitType": "Melee" ,
+		"movement": 2 ,
+		"strength": 5 ,
+		"cost": 20 ,
+		"uniques": [] ,
+		"attackSound": "" ,
+		"civilopediaText": [
+			{
+				"Separator": true
+			} ,
+			{
+				"text": "Soldier"
+			}
+		]
+	} ,
+
+    // Ranged
+    {
+		"name": "Ranged Unit" ,
+		"unitType": "Ranged" ,
+		"movement": 2 ,
+		"range": 2 ,
+		"strength": 5 ,
+		"rangedStrength": 6 ,
+		"cost": 20 ,
+		"uniques": [] ,
+		"attackSound": "" ,
+        "requiredTech": "Rebirth" ,
+		"civilopediaText": [
+			{
+				"Separator": true
+			} ,
+			{
+				"text": "Mortar"
+			}
+		]
+	} ,
+	
+	{
+        "name": "Scout Drone" ,
+        "unitType": "Drone" , 
+        "movement": 5 ,
+        "cost": 50 ,
+        "strength": 1 ,
+        "uniques": ["[-99]% Strength <vs [Land] units>", "Take [10]% health for every turn"] ,
+        "attackSound": "" ,
+        "requiredTech": "Rebirth" ,
+        "civilopediaText": [
+            {
+                "Separator": true
+            } ,
+            {
+                "text": "Scouting"
+            }
+        ]
+    } ,
+	
+	// B. Barbarian-Criminal Units //
+
+	{
+		"name": "Terrorist",
+		"unitType": "Barbarian-Unit",
+		"uniqueTo": "Barbarians",
+		"replaces": "Soldier",
+		"movement": 2,
+		"strength": 5,
+		"cost": 20,
+		"uniques": ["Barbarians", "[+50]% Strength <vs cities>"],
+		"attackSound": "",
+		"civilopediaText": [
+			{
+				"Separator": true
+			},
+			{
+				"text": "Destroy"
+			}
+		]
+	} ,
+
+	// C. Race or Nation Units
+
+	// C1. Human
+	// C1. Civilian
+	{
+	    "name": "Survivors",
+	    "unitType": "Civilian Human",
+	    "movement": 2 ,
+	    "cost": 20,
+	    "replaces": "Settler",
+	    "uniqueTo": "Human",
+	    "uniques": [
+	        "Human",
+	        "Founds a new city",
+	        "Can build [Land] improvements on tiles"
+	        ],
+	        "civilopediaText": [
+			{
+				"Separator": true
+			} ,
+			{
+                "text": "Human Survivors"
+            }
+		]
+	}
+	{
+		"name": "Survivor Worker" ,
+		"unitType": "Civilian Human" ,
+		"movement": 2 ,
+		"uniqueTo": "Human",
+		"uniques": [
+		    "Human",
+			"Can build [Land] improvements on tiles" ,
+			"May create improvements on land resources" ,
+			"May create improvements on water resources" ,
+			"Can build [Water] improvements on tiles"
+		] ,
+		"cost": 20 ,
+		"civilopediaText": [
+			{
+				"Separator": true
+			} ,
+			{
+                "text": "."
+            }
+		]
+	},
+	
+	// C1. Combatan
+	{
+	    "name": "Remnants",
+	    "unitType": "Human Melee",
+	    "movement": 2,
+	    "cost": 20,
+	    "uniqueTo": "Human",
+	    "uniques": [
+	        "Human"
+	        ]
+	}
+
+	// C4. Bird
+
+	// C5. Mushroom
+	{
+		"name": "Spore Shaper" ,
+		"unitType": "Civilian Mushroom" ,
+		"movement": 2 ,
+		"uniqueTo": "Mushroom",
+		"uniques": [
+			"Can build [Land] improvements on tiles" ,
+			"May create improvements on land resources" 
+		] ,
+		"cost": 20 ,
+		"civilopediaText": [
+			{
+				"Separator": true
+			} ,
+			{
+                "text": "Build! Build! Build!"
+            }
+		]
+	}
+	
+	// C6. Plant
+
+	// C7. Fish
+]
